@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phase</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Auth Screen -->
+    <div class="auth-screen" id="authScreen">
+        <div class="auth-container">
+            <div class="auth-logo">phase</div>
+            <div class="auth-form" id="authForm">
+                <div class="auth-avatar-upload" id="authAvatarUpload">
+                    <input type="file" id="authAvatarInput" accept="image/*" hidden>
+                    <span class="auth-avatar-text">+</span>
+                </div>
+                <div class="auth-field">
+                    <div class="auth-dot" id="authDotNick"></div>
+                    <input type="text" id="authNickname" class="auth-input" placeholder="" autocomplete="off" maxlength="16">
+                    <label class="auth-label">nickname</label>
+                </div>
+                <div class="auth-field">
+                    <div class="auth-dot" id="authDotPass"></div>
+                    <input type="password" id="authPassword" class="auth-input" placeholder="" autocomplete="off" maxlength="32">
+                    <label class="auth-label">password</label>
+                </div>
+                <div class="auth-error" id="authError"></div>
+                <button class="auth-btn" id="authBtn">enter</button>
+                <div class="auth-switch" id="authSwitch">
+                    <span id="authSwitchText">need an account?</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Desktop -->
+    <div class="desktop hidden" id="desktop">
+        <div class="dock">
+            <div class="dock-item" id="openGlobal" data-tooltip="global">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                </svg>
+            </div>
+            <div class="dock-item" id="openContacts" data-tooltip="contacts">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="8" r="4"/>
+                    <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                </svg>
+            </div>
+            <div class="dock-item" id="openGroups" data-tooltip="groups">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="9" cy="7" r="3"/>
+                    <circle cx="15" cy="7" r="3"/>
+                    <path d="M3 18c0-3 3-5 6-5s6 2 6 5"/>
+                    <path d="M15 13c3 0 6 2 6 5"/>
+                </svg>
+            </div>
+            <div class="dock-item" id="openSettings" data-tooltip="settings">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <circle cx="12" cy="12" r="3"/>
+                    <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+                </svg>
+            </div>
+            <div class="dock-separator"></div>
+            <div class="dock-item" id="logoutBtn" data-tooltip="logout">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4M16 17l5-5-5-5M21 12H9"/>
+                </svg>
+            </div>
+        </div>
+        <div class="status-bar">
+            <div class="status-left">
+                <div class="status-avatar" id="statusAvatar"></div>
+                <span class="status-name" id="statusName"></span>
+            </div>
+            <span class="status-time" id="statusTime"></span>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
